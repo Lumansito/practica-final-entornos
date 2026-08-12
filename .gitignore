@@ -1,0 +1,17 @@
+# Bases de datos / volúmenes
+db_data/
+
+# Texto extraído de los PDF (generado)
+pdf/texto/
+
+# Sistemas operativos
+Thumbs.db
+.DS_Store
+
+# Entornos / editores
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
