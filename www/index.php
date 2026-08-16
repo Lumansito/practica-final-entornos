@@ -63,6 +63,14 @@ include 'assets/plantilla.php';
     </div>
 </div>
 
+<h2 class="h5 mt-4">Entregables</h2>
+<ul class="list-group">
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+        Ejercicios resueltos (por carpeta)
+        <a class="btn btn-sm btn-primary" href="/entregables/" target="_blank">Abrir</a>
+    </li>
+</ul>
+
 <h2 class="h5 mt-4">Ejercicios próximos</h2>
 <ul class="list-group">
     <li class="list-group-item d-flex justify-content-between align-items-center">
